@@ -13,8 +13,8 @@ AGENTS.md
 .opencode/
 
 # Documentación / políticas (no necesarios para la extensión)
-PRIVACY.md
-README.md
+#PRIVACY.md
+#README.md
 
 # Pruebas y calidad (solo desarrollo)
 test/
