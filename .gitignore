@@ -1,0 +1,22 @@
+# Essential para la extensión (SE SUBE):
+#   manifest.json, content.js, background.js
+#   popup.html, popup.js, popup.css, icons/
+
+# Node.js
+node_modules/
+package-lock.json
+
+# OpenCode / MCP (solo desarrollo local)
+.mcp.json
+opencode.json
+AGENTS.md
+.opencode/
+
+# Documentación / políticas (no necesarios para la extensión)
+PRIVACY.md
+README.md
+
+# Pruebas y calidad (solo desarrollo)
+test/
+package.json
+eslint.config.js
